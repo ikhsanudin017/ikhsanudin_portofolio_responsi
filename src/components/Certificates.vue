@@ -1,17 +1,17 @@
 <template>
-  <section id="certificates" class="relative bg-transparent py-24 font-tech overflow-hidden">
-    <div class="container mx-auto px-6 relative z-10">
-      <div v-reveal class="section-heading text-center mb-16">
-        <h2 class="text-5xl font-bold text-slate-100 mb-4 animate-pulse-slow" style="text-shadow: 0 0 15px rgba(34, 211, 238, 0.4);">
+  <section id="certificates" class="relative bg-transparent py-16 sm:py-24 font-tech overflow-hidden">
+    <div class="container mx-auto px-4 sm:px-6 relative z-10">
+      <div v-reveal class="section-heading text-center mb-10 sm:mb-16">
+        <h2 class="text-2xl sm:text-4xl md:text-5xl font-bold text-slate-100 mb-3 sm:mb-4 leading-tight animate-pulse-slow" style="text-shadow: 0 0 15px rgba(34, 211, 238, 0.4);">
           SERTIFIKAT & PENCAPAIAN
         </h2>
-        <div class="w-40 h-1 bg-gradient-to-r from-cyan-400 to-emerald-400 mx-auto rounded-full animate-glow"></div>
-        <p class="mt-4 text-slate-300 text-lg">
+        <div class="w-32 sm:w-40 h-1 bg-gradient-to-r from-cyan-400 to-emerald-400 mx-auto rounded-full animate-glow"></div>
+        <p class="mt-4 text-slate-300 text-sm sm:text-lg px-2">
           Sertifikat dan pencapaian yang telah saya raih dalam perjalanan belajar.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-8">
         <div
           v-for="(certificate, index) in certificates"
           v-reveal="index"
@@ -106,21 +106,21 @@
 
     <div
       v-if="selectedCertificate"
-      class="certificate-modal fixed inset-0 bg-black/90 flex items-center justify-center z-50 p-4"
+      class="certificate-modal fixed inset-0 bg-black/90 flex items-center justify-center z-50 p-2.5 sm:p-4"
       @click="closeCertificateModal"
     >
-      <div class="certificate-dialog relative w-full max-w-6xl h-[90vh] bg-slate-800 rounded-lg overflow-hidden">
-        <div class="certificate-dialog-heading flex justify-between items-center p-4 bg-slate-900 border-b border-slate-700">
-          <div>
-            <h3 class="text-xl font-bold text-white">{{ selectedCertificate.title }}</h3>
-            <p class="text-cyan-400">{{ selectedCertificate.issuer }}</p>
+      <div class="certificate-dialog relative w-full max-w-6xl h-[88dvh] max-h-[88dvh] flex flex-col bg-slate-800 rounded-lg overflow-hidden">
+        <div class="certificate-dialog-heading flex flex-wrap justify-between items-center gap-2.5 p-3 sm:p-4 bg-slate-900 border-b border-slate-700 shrink-0">
+          <div class="min-w-0">
+            <h3 class="text-base sm:text-xl font-bold text-white leading-snug">{{ selectedCertificate.title }}</h3>
+            <p class="text-xs sm:text-sm text-cyan-400">{{ selectedCertificate.issuer }}</p>
           </div>
-          <div class="flex gap-2">
+          <div class="flex gap-2 shrink-0">
             <a
               v-if="selectedCertificate.pdf_url && selectedCertificate.pdf_url !== '#'"
               :href="selectedCertificate.pdf_url"
               target="_blank"
-              class="px-4 py-2 bg-cyan-600 text-white rounded hover:bg-cyan-700 transition-colors flex items-center gap-2"
+              class="px-3 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm bg-cyan-600 text-white rounded hover:bg-cyan-700 transition-colors flex items-center gap-1.5"
             >
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
@@ -131,14 +131,14 @@
             </a>
             <button
               @click="closeCertificateModal"
-              class="px-4 py-2 bg-slate-600 text-white rounded hover:bg-slate-700 transition-colors"
+              class="px-3 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm bg-slate-600 text-white rounded hover:bg-slate-700 transition-colors"
             >
               Tutup
             </button>
           </div>
         </div>
 
-        <div class="w-full h-full flex items-center justify-center p-4" @click.stop>
+        <div class="flex-1 min-h-0 w-full flex items-center justify-center p-2 sm:p-4" @click.stop>
           <img
             v-if="selectedCertificate.image_url"
             :src="selectedCertificate.image_url"
@@ -453,6 +453,9 @@ onMounted(async () => {
 .animate-pulse-slow { animation: pulse-slow 3s ease-in-out infinite; }
 
 @media (max-width: 768px) {
+  .card-content {
+    padding: 1.15rem;
+  }
   .action-links {
     flex-direction: column;
     gap: 0.5rem;

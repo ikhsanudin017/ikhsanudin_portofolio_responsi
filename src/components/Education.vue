@@ -1,6 +1,6 @@
 <template>
-  <section id="education" class="relative bg-transparent py-24 font-tech overflow-hidden">
-    <div class="container mx-auto px-6 relative z-10">
+  <section id="education" class="relative bg-transparent py-16 sm:py-24 font-tech overflow-hidden">
+    <div class="container mx-auto px-4 sm:px-6 relative z-10">
       <SectionTitle title="Riwayat Pendidikan" />
 
       <div class="education-timeline">
@@ -122,11 +122,11 @@ onMounted(async () => {
 .card-timeline:hover { border-color: #22d3ee80; box-shadow: 0 12px 30px #0ea5e918; }
 .card-timeline:hover::before { border-color: #22d3ee80; }
 @media (max-width: 767px) {
-  .education-timeline { gap: 24px; padding-inline: 0; }
-  .timeline-line { left: 20px; }
-  .timeline-row { grid-template-columns: 40px minmax(0, 1fr); column-gap: 20px; }
-  .timeline-node { grid-column: 1; width: 36px; height: 36px; }
-  .left-timeline .card-timeline, .right-timeline .card-timeline { grid-column: 2; padding: 18px; }
+  .education-timeline { gap: 20px; padding-inline: 0; }
+  .timeline-line { left: 17px; }
+  .timeline-row { grid-template-columns: 34px minmax(0, 1fr); column-gap: 14px; }
+  .timeline-node { grid-column: 1; width: 32px; height: 32px; }
+  .left-timeline .card-timeline, .right-timeline .card-timeline { grid-column: 2; padding: 15px 16px; }
   .left-timeline .card-timeline::before, .right-timeline .card-timeline::before { left: -7px; right: auto; transform: rotate(-135deg); }
   .card-timeline h3 { font-size: 16px; line-height: 1.5; }
   .card-timeline p { font-size: 13px; }

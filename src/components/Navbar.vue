@@ -1,12 +1,12 @@
 <template>
   <header
     :class="[
-      'site-header sticky top-0 z-50 transition-all duration-300 font-tech',
-      isScrolled ? 'bg-slate-900/80 backdrop-blur-lg border-b border-cyan-400/20' : 'bg-transparent'
+      'site-header sticky top-0 z-50 transition-all duration-300 font-tech border-b',
+      isScrolled ? 'bg-slate-900/80 backdrop-blur-lg border-cyan-400/20' : 'bg-transparent border-cyan-400/10'
     ]"
   >
-    <nav class="container mx-auto px-6 h-20 flex justify-between items-center gap-4">
-      <div class="text-2xl font-bold">
+    <nav class="container mx-auto px-4 sm:px-6 h-16 sm:h-20 flex justify-between items-center gap-4">
+      <div class="text-xl sm:text-2xl font-bold">
         <a href="#" class="tech-logo">IKHSANUDIN</a>
       </div>
 
@@ -40,7 +40,7 @@
     </nav>
 
     <transition name="mobile-menu-fade">
-      <div id="mobile-navigation" v-if="isMobileMenuOpen" class="lg:hidden bg-slate-900/95 backdrop-blur-lg absolute top-0 left-0 w-full h-screen">
+      <div id="mobile-navigation" v-if="isMobileMenuOpen" class="lg:hidden bg-slate-900/95 backdrop-blur-lg absolute top-0 left-0 w-full h-[100dvh]">
         <ul class="flex flex-col items-center justify-center h-full space-y-8">
           <li v-for="link in navLinks" :key="link.href">
             <a :href="link.href" @click="closeMobileMenu" class="mobile-nav-link">{{ link.text }}</a>

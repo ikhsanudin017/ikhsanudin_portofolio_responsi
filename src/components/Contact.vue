@@ -1,5 +1,5 @@
 <template>
-  <footer id="contact" class="relative bg-transparent py-24 font-tech overflow-hidden">
+  <footer id="contact" class="relative bg-transparent pt-16 pb-24 sm:py-24 font-tech overflow-hidden">
     <div v-reveal class="container mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
       <div class="mb-8 sm:mb-12">
         <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-100 mb-4 animate-pulse-slow" style="text-shadow: 0 0 15px rgba(34, 211, 238, 0.4);">

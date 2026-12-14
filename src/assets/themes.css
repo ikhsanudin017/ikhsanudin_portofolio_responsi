@@ -60,29 +60,93 @@ html.theme-switching::view-transition-group(root) { animation-duration: 0s; }
 :root[data-theme='light'] .hero-button--secondary:hover { border-color: var(--accent-ink); }
 :root[data-theme='light'] .hero-contact { color: #536b85; }
 :root[data-theme='light'] .hero-contact span { color: var(--accent-ink); }
-:root[data-theme='light'] .orbit-art, :root[data-theme='light'] .orbit-halo { display: none; }
-:root[data-theme='light'] .studio-art { display: block; position: absolute; inset: 0; }
-:root[data-theme='light'] .studio-disc { position: absolute; inset: 12%; border-radius: 50%; background: #007bff; transform: rotate(9deg); animation: studio-drift 12s ease-in-out infinite alternate; }
-:root[data-theme='light'] .studio-outline { position: absolute; inset: 7%; border: 1px solid #76b7ff; border-radius: 50%; transform: rotate(-12deg); }
-:root[data-theme='light'] .studio-sunburst { position: absolute; width: 26%; top: 1%; right: 0; color: #007bff; animation: studio-turn 60s linear infinite; }
-:root[data-theme='light'] .studio-caption { position: absolute; right: 2%; bottom: 9%; color: #536b85; font: italic 12px Georgia, serif; transform: rotate(-4deg); }
-:root[data-theme='light'] .portrait-float { inset: 16%; }
-:root[data-theme='light'] .portrait-window { border-radius: 50%; border: 8px solid #ffffff; background: #ffffff; overflow: hidden; box-shadow: 0 15px 30px #0068db20, 0 0 0 1px #0068db1a; }
-:root[data-theme='light'] .profile-avatar { display: block; object-position: center 30%; filter: saturate(.9); }
-:root[data-theme='light'] .portrait-topline, :root[data-theme='light'] .portrait-scan { display: none; }
-:root[data-theme='light'] .portrait-shade { background: linear-gradient(180deg, transparent 48%, #ffffff38 62%, #fffffff5 91%); }
-:root[data-theme='light'] .portrait-caption { bottom: 10%; left: 14%; right: 14%; gap: 2px; }
-:root[data-theme='light'] .portrait-caption span:first-child { color: #15365b; font: italic 22px/1.2 Georgia, serif; }
-:root[data-theme='light'] .portrait-caption span:last-child { color: #536b85; font-size: 8px; line-height: 1.8; }
-:root[data-theme='light'] .floating-label { background: #fffffff5; border: 1px solid #d5e5f7; border-radius: 3px; box-shadow: 4px 5px 0 #d7e8fc70; }
-:root[data-theme='light'] .floating-label--code { top: 16%; right: -1%; }
-:root[data-theme='light'] .floating-label--design { bottom: 12%; left: -1%; }
-:root[data-theme='light'] .floating-label small { color: #536b85; }
-:root[data-theme='light'] .floating-label strong { color: #15365b; }
-:root[data-theme='light'] .label-icon { color: #0064d2; background: #eaf3ff; border-color: #d5e5f7; border-radius: 2px; }
-:root[data-theme='light'] .label-icon--green { color: #0064d2; background: #eaf3ff; border-color: #d5e5f7; }
-:root[data-theme='light'] .orbit-coordinate { color: #536b85; }
-:root[data-theme='light'] .coordinate-dot { background: #007bff; }
+/* Interactive hanging ID card — Collector's Royal Blue & Porcelain White Swiss Studio Badge. */
+:root[data-theme='light'] .id-stage {
+  --lanyard-main: #0060d1;
+  --lanyard-main-top: #1d86ff;
+  --lanyard-main-end: #00449e;
+  --lanyard-back: #003882;
+  --lanyard-back-end: #0052b8;
+  --lanyard-back-stripe: #ffffff1f;
+  --lanyard-edge: #93c5fd;
+  --lanyard-pattern: #ffffff28;
+  --lanyard-rail: #ffffff77;
+  --lanyard-text: #ffffff;
+  --keeper-bg: #0f2947;
+  --keeper-border: #60a5fa;
+  --keeper-accent: #ffffff;
+  --clasp-light: #ffffff;
+  --clasp-mid: #cbd8e6;
+  --clasp-dark: #7d95ae;
+  --clasp-stroke: #95b1cf;
+}
+:root[data-theme='light'] .id-spotlight { background: radial-gradient(circle, #007bff18 0%, #76b7ff22 44%, transparent 72%); }
+:root[data-theme='light'] .mount-plate { background: linear-gradient(180deg, #f4f8ff, #d6e6fb); border-color: #95bde6; box-shadow: 0 3px 10px #0068db1a; }
+:root[data-theme='light'] .mount-pin { background: #0068db; }
+:root[data-theme='light'] .id-shadow { background: radial-gradient(ellipse at center, #15365b2b 0%, transparent 72%); }
+:root[data-theme='light'] .id-card-rig:focus-visible .id-card-face { box-shadow: 0 0 0 2px #0068db, 0 24px 50px #0068db22; }
+:root[data-theme='light'] .id-card-face {
+  background: linear-gradient(165deg, #ffffff 0%, #f2f7ff 100%);
+  border-color: #bfd9fa;
+  box-shadow: 0 28px 56px #0068db1f, 0 6px 16px #15365b10, inset 0 1px 0 #ffffff;
+  backdrop-filter: none;
+}
+:root[data-theme='light'] .id-art-bg { color: #0068db; }
+:root[data-theme='light'] .id-spine { background: linear-gradient(180deg, #0056c2 0%, #007bff 55%, #389bff 100%); border-right-color: #93c5fd88; color: #ffffff; }
+:root[data-theme='light'] .id-spine-dot { background: #ffffff; }
+:root[data-theme='light'] .id-top-band {
+  background:
+    radial-gradient(#ffffff26 1px, transparent 1px),
+    linear-gradient(135deg, #0054bd 0%, #007bff 100%);
+  background-size: 9px 9px, 100% 100%;
+  border-bottom-color: #0054bd;
+}
+:root[data-theme='light'] .id-slot { background: #dceaff; border-color: #93c5fd; box-shadow: inset 0 1px 3px #15365b33; }
+:root[data-theme='light'] .id-slot span { background: #c5ddfc; }
+:root[data-theme='light'] .id-emblem { color: #ffffff; }
+:root[data-theme='light'] .id-monogram { color: #ffffff; }
+:root[data-theme='light'] .id-pass-tag { color: #0064d2; }
+:root[data-theme='light'] .id-serial-top { color: #536b85; }
+:root[data-theme='light'] .id-slashes { color: #bfdbfe; }
+:root[data-theme='light'] .id-top-band .id-pass-tag { color: #e0f2fe; }
+:root[data-theme='light'] .id-top-band .id-serial-top { color: #dbeafe; }
+:root[data-theme='light'] .id-badge-dot { background: #ffffff; box-shadow: 0 0 8px #ffffffaa; }
+:root[data-theme='light'] .id-photo-shell { background: linear-gradient(140deg, #60a5fa88 0%, #007bff44 55%, #93c5fd55 100%); }
+:root[data-theme='light'] .id-photo-frame { background: radial-gradient(circle at 50% 30%, #ffffff 0%, #edf4ff 64%, #cfe2ff 100%); }
+:root[data-theme='light'] .id-photo-art { color: #0068db; }
+:root[data-theme='light'] .id-photo { mix-blend-mode: multiply; filter: contrast(1.02) saturate(1.02); }
+:root[data-theme='light'] .id-photo-fade { background: linear-gradient(180deg, transparent 0%, #edf4ff66 72%, #f4f8ffeb 100%); }
+:root[data-theme='light'] .id-photo-side { color: #34577888; }
+:root[data-theme='light'] .id-status-pill { background: #fffffff2; border-color: #c7defa; color: #15365b; box-shadow: 0 2px 8px #0068db16; }
+:root[data-theme='light'] .id-status-pulse { background: #007bff; }
+:root[data-theme='light'] .id-overline { color: #0064d2; }
+:root[data-theme='light'] .id-card-name { background: none; background-clip: border-box; -webkit-background-clip: border-box; color: #15365b; font-family: Georgia, 'Times New Roman', serif; font-weight: 500; letter-spacing: -0.04em; }
+:root[data-theme='light'] .id-card-role { color: #536b85; }
+:root[data-theme='light'] .id-nfc { color: #0068db88; }
+:root[data-theme='light'] .id-chip { color: #4778a8; background: linear-gradient(135deg, #eef5ff 0%, #d4e4f7 100%); border: 1px solid #b5cef0; }
+:root[data-theme='light'] .id-holo-strip { background: linear-gradient(90deg, #93c5fd66 0%, #007bffbb 30%, #60a5faee 50%, #a5b4fccc 74%, #93c5fd66 100%); }
+:root[data-theme='light'] .id-barcode { color: #15365ba8; }
+:root[data-theme='light'] .id-foot-serial { color: #536b85; }
+:root[data-theme='light'] .id-seal { color: #0068db; }
+:root[data-theme='light'] .id-back-top { background: #eaf3ff; }
+:root[data-theme='light'] .id-magstrip { background: linear-gradient(110deg, #102a49 0%, #1b4b82 48%, #102a49 100%); border-color: #c7defa; }
+:root[data-theme='light'] .id-magstrip-code { color: #dbeafeaa; }
+:root[data-theme='light'] .id-back-motto { border-left-color: #007bff; background: #eef5ff; color: #345778; font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+:root[data-theme='light'] .id-spec-item { background: #f2f7ff; border-color: #d5e5f7; border-left-color: #007bff; }
+:root[data-theme='light'] .id-spec-icon { color: #0064d2; background: #e3efff; border-color: #c7defa; }
+:root[data-theme='light'] .id-spec-icon--alt { color: #0064d2; background: #e3efff; border-color: #c7defa; }
+:root[data-theme='light'] .id-spec-label { color: #536b85; }
+:root[data-theme='light'] .id-spec-value { color: #15365b; }
+:root[data-theme='light'] .id-pill { background: #eaf3ff; border-color: #d5e5f7; color: #345778; }
+:root[data-theme='light'] .id-signature-row { background: #f2f7ff; border-color: #c7defa; }
+:root[data-theme='light'] .id-sig-label { color: #536b85; }
+:root[data-theme='light'] .id-signature { color: #15365b; }
+:root[data-theme='light'] .id-card-foot--back { border-color: #d5e5f7; }
+:root[data-theme='light'] .id-exploring { color: #536b85; }
+:root[data-theme='light'] .id-exploring-dot { background: #007bff; }
+:root[data-theme='light'] .id-qr-mini { color: #0064d299; }
+:root[data-theme='light'] .id-foil { background: linear-gradient(125deg, transparent 20%, #93c5fd2e 38%, #e0e7ff33 50%, #ffffff55 62%, transparent 80%); mix-blend-mode: soft-light; }
+:root[data-theme='light'] .id-glare { background: radial-gradient(circle at var(--glare-x, 50%) var(--glare-y, 35%), #ffffffb8 0%, #93c5fd28 32%, transparent 62%); mix-blend-mode: soft-light; }
 :root[data-theme='light'] .scroll-cue, :root[data-theme='light'] .hero-note, :root[data-theme='light'] .hero-index { color: #536b85; }
 :root[data-theme='light'] .scroll-track { border-color: #95bde6; }
 :root[data-theme='light'] .scroll-track span { background: var(--accent-ink); }
@@ -92,7 +156,7 @@ html.theme-switching::view-transition-group(root) { animation-duration: 0s; }
 
 /* Shared content remains readable, including asynchronously loaded API cards. */
 :root[data-theme='light'] .section-heading { text-align: left; max-width: 1120px; margin-inline: auto; border-bottom: 1px solid var(--rule); padding-bottom: 24px; }
-:root[data-theme='light'] .section-heading h2, :root[data-theme='light'] #contact h2 { color: var(--ink); font-family: Georgia, 'Times New Roman', serif; font-size: clamp(30px, 3.4vw, 48px); font-weight: 400; letter-spacing: -.03em; text-shadow: none !important; animation: none; filter: none; }
+:root[data-theme='light'] .section-heading h2, :root[data-theme='light'] #contact h2 { color: var(--ink); font-family: Georgia, 'Times New Roman', serif; font-size: clamp(25px, 6.2vw, 48px); font-weight: 400; letter-spacing: -.03em; text-shadow: none !important; animation: none; filter: none; }
 :root[data-theme='light'] .section-heading > .animate-glow { margin-left: 0; width: 42px; height: 3px; background: var(--accent-ink); box-shadow: none; animation: none; }
 :root[data-theme='light'] .section-heading p { color: var(--muted); font-size: 15px; }
 :root[data-theme='light'] .text-slate-100, :root[data-theme='light'] .text-slate-200 { color: var(--ink); }
@@ -141,14 +205,10 @@ html.theme-switching::view-transition-group(root) { animation-duration: 0s; }
 :root[data-theme='light'] .certificate-dialog-heading h3 { color: var(--ink); }
 :root[data-theme='light'] .certificate-dialog-heading button, :root[data-theme='light'] .certificate-dialog-heading a { background: #0068db; color: #ffffff; }
 
-@keyframes studio-turn { to { transform: rotate(360deg); } }
-@keyframes studio-drift { to { transform: rotate(3deg) translateY(-8px); } }
 @media (max-width: 767px) {
   :root[data-theme='light'] .section-heading { padding-bottom: 20px; }
   :root[data-theme='light'] .card-timeline h3 { font-size: 16px; }
-  :root[data-theme='light'] .studio-caption { display: none; }
-  :root[data-theme='light'] .portrait-window { border-width: 5px; }
-  :root[data-theme='light'] .portrait-caption span:first-child { font-size: 18px; }
+  :root[data-theme='light'] .mount-plate { border-top: 1px solid #95bde6; }
 }
 @media (max-width: 359px) {
   .site-header nav { padding-inline: 16px; gap: 8px; }
